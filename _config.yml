@@ -1,8 +1,5 @@
-# Сайт-визитка Minecraft-сервера (GitHub Pages, тема jekyll-theme-minimal)
-
-# ---------- Заполните эти поля ----------
-title: LSS Minecraft Server            # заголовок в боковой панели
-description: Ванильный выживальный сервер с приватами
+title: LSS Minecraft Server
+description: Приватный ванильный Minecraft сервер
 lang: ru
 
 # Используются на страницах как {{ site.server_address }} и т. д.
