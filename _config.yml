@@ -1,0 +1,31 @@
+# Сайт-визитка Minecraft-сервера (GitHub Pages, тема jekyll-theme-minimal)
+
+# ---------- Заполните эти поля ----------
+title: LSS Minecraft Server            # заголовок в боковой панели
+description: Ванильный выживальный сервер с приватами
+lang: ru
+
+# Используются на страницах как {{ site.server_address }} и т. д.
+server_address: "mc.aamaa.org"   # адрес для подключения
+mc_version: "1.21.11"                # версия клиента
+admin_contact: "Telegram: имя_администратора"  # как связаться с администратором
+
+# Для сайта-проекта (username.github.io/репозиторий) укажите baseurl: "/репозиторий"
+# Для сайта пользователя (username.github.io) оставьте пустым.
+baseurl: ""
+# url: "https://lssmc.github.io"
+# ----------------------------------------
+
+theme: jekyll-theme-minimal
+show_downloads: false     # убрать кнопки скачивания архива из боковой панели
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .gitignore

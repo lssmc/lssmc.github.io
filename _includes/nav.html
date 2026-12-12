@@ -1,0 +1,6 @@
+<nav class="site-nav" aria-label="Разделы сайта">
+  <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="current"{% endif %}>Главная</a>
+  {% for item in site.data.nav %}
+  <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="current"{% endif %}>{{ item.title }}</a>
+  {% endfor %}
+</nav>
