@@ -1,11 +1,11 @@
-title: LSS Minecraft Server
+title: AMA Minecraft Server
 description: Приватный ванильный Minecraft сервер
 lang: ru
 
 # Используются на страницах как {{ site.server_address }} и т. д.
-server_address: "mc.aamaa.org"   # адрес для подключения
+server_address: "194.135.82.220:25565"   # адрес для подключения
 mc_version: "1.21.11"                # версия клиента
-admin_contact: "Telegram: имя_администратора"  # как связаться с администратором
+admin_contact: "Telegram-bot для подачи заявки: @amamc_bot"
 
 # Для сайта-проекта (username.github.io/репозиторий) укажите baseurl: "/репозиторий"
 # Для сайта пользователя (username.github.io) оставьте пустым.
